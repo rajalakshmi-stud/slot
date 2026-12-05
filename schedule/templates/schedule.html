@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semester Slot Time Table</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f4ff;
+            padding: 30px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #312e81, #6366f1);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        .details {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            line-height: 2;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 850px;
+        }
+
+        th, td {
+            border: 1px solid #c7d2fe;
+            padding: 18px 10px;
+            text-align: center;
+        }
+
+        th {
+            background: #4338ca;
+            color: white;
+        }
+
+        td {
+            background: #eef2ff;
+            font-weight: bold;
+        }
+
+        .break {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .subject {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>SEMESTER TIME TABLE</h1>
+    <p>Department of Cyber Security</p>
+    <p>Saveetha Engineering College</p>
+</header>
+
+<div class="details">
+    <p><b>Student Name:</b> Rajalakshmi R</p>
+    <p><b>Department:</b> Cyber Security</p>
+    <p><b>College:</b> Saveetha Engineering College</p>
+    <p><b>Academic Schedule:</b> Monday - Saturday</p>
+</div>
+
+<div class="table-container">
+<table>
+    <tr>
+        <th>Day / Time</th>
+        <th>8:00 - 9:00</th>
+        <th>9:00 - 10:00</th>
+        <th>10:00 - 10:15</th>
+        <th>10:15 - 11:15</th>
+        <th>11:15 - 12:15</th>
+        <th>12:15 - 1:00</th>
+        <th>1:00 - 2:00</th>
+        <th>2:00 - 3:00</th>
+        <th>3:00 - 4:30</th>
+    </tr>
+
+    <tr>
+        <th>Monday</th>
+        <td class="subject">FWA</td>
+        <td class="subject">Python</td>
+        <td class="break">Break</td>
+        <td class="subject">CA</td>
+        <td class="subject">SE</td>
+        <td class="break">Lunch</td>
+        <td class="subject">English</td>
+        <td class="subject">EDM</td>
+        <td class="subject">Lab</td>
+    </tr>
+
+    <tr>
+        <th>Tuesday</th>
+        <td class="subject">Python</td>
+        <td class="subject">CA</td>
+        <td class="break">Break</td>
+        <td class="subject">FWA</td>
+        <td class="subject">English</td>
+        <td class="break">Lunch</td>
+        <td class="subject">SE</td>
+        <td class="subject">EDM</td>
+        <td class="subject">Lab</td>
+    </tr>
+
+    <tr>
+        <th>Wednesday</th>
+        <td class="subject">SE</td>
+        <td class="subject">FWA</td>
+        <td class="break">Break</td>
+        <td class="subject">Python</td>
+        <td class="subject">CA</td>
+        <td class="break">Lunch</td>
+        <td class="subject">EDM</td>
+        <td class="subject">English</td>
+        <td class="subject">Lab</td>
+    </tr>
+
+    <tr>
+        <th>Thursday</th>
+        <td class="subject">CA</td>
+        <td class="subject">SE</td>
+        <td class="break">Break</td>
+        <td class="subject">English</td>
+        <td class="subject">FWA</td>
+        <td class="break">Lunch</td>
+        <td class="subject">Python</td>
+        <td class="subject">EDM</td>
+        <td class="subject">Lab</td>
+    </tr>
+
+    <tr>
+        <th>Friday</th>
+        <td class="subject">EDM</td>
+        <td class="subject">Python</td>
+        <td class="break">Break</td>
+        <td class="subject">SE</td>
+        <td class="subject">CA</td>
+        <td class="break">Lunch</td>
+        <td class="subject">FWA</td>
+        <td class="subject">English</td>
+        <td class="subject">Lab</td>
+    </tr>
+
+    <tr>
+        <th>Saturday</th>
+        <td class="subject">English</td>
+        <td class="subject">FWA</td>
+        <td class="break">Break</td>
+        <td class="subject">EDM</td>
+        <td class="subject">Python</td>
+        <td class="break">Lunch</td>
+        <td class="subject">CA</td>
+        <td class="subject">SE</td>
+        <td class="subject">Lab</td>
+    </tr>
+</table>
+</div>
+
+<footer>
+    <p>© 2026 Saveetha Engineering College | Semester Time Table</p>
+</footer>
+
+</body>
+</html>
