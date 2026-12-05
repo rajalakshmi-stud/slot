@@ -27,9 +27,38 @@ Add your course schedule using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
+Forked the given GitHub repository into my GitHub account.
+
+Cloned the repository into the local system using Git.
+
+Created a Django project named timetable.
+
+Created a Django application named schedule.
+
+Added the application to INSTALLED_APPS in settings.py.
+
+Created a view function to display the semester timetable.
+
+Created the HTML template schedule.html to design the timetable.
+
+Configured URL routing using urls.py.
+
+Tested the website locally using the Django development server.
+
+Uploaded the project files to GitHub.
+
+Deployed the Django application on Render.
+
+Verified that the semester timetable website was accessible online.
 
 
 ## OUTPUT
+
+<img width="1866" height="896" alt="image" src="https://github.com/user-attachments/assets/c49bffc8-7082-4cf2-8459-de3eaadc081f" /> 
+
+<img width="1877" height="827" alt="image" src="https://github.com/user-attachments/assets/6556ee42-2a0c-4632-a664-e3884c3949ec" />
+
+
 
 
 ## RESULT
